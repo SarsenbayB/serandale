@@ -34,7 +34,6 @@ const CONTACTS = [
 export default function Footer() {
   return (
     <footer className="relative bg-black border-t border-white/10 overflow-hidden">
-      {/* Subtle gradient glow at top */}
       <div
         className="absolute top-0 left-1/2 -translate-x-1/2 w-2/3 h-[1px] pointer-events-none"
         style={{
@@ -50,10 +49,8 @@ export default function Footer() {
       />
 
       <div className="max-w-360 mx-auto px-5 md:px-8 lg:px-12 pt-14 pb-8">
-        {/* Main footer grid */}
         <div className="grid grid-cols-1 gap-10 md:grid-cols-3 md:gap-8 mb-12">
 
-          {/* Brand column */}
           <div className="flex flex-col gap-4">
             <a href="/" className="inline-block">
               <h2 className="text-white font-[var(--font-montserrat)] font-medium text-[22px] tracking-wide">
@@ -81,7 +78,6 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Navigation column */}
           <div className="flex flex-col gap-3">
             <span
               className="font-[var(--font-montserrat)] font-medium text-white/40 uppercase tracking-[0.12em] mb-1"
@@ -101,7 +97,6 @@ export default function Footer() {
             ))}
           </div>
 
-          {/* Contacts column */}
           <div className="flex flex-col gap-3">
             <span
               className="font-[var(--font-montserrat)] font-medium text-white/40 uppercase tracking-[0.12em] mb-1"
@@ -129,10 +124,8 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Divider */}
         <div className="w-full h-[1px] bg-white/10 mb-6" />
 
-        {/* Bottom bar */}
         <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
           <span
             className="font-[var(--font-montserrat)] text-white/30"
