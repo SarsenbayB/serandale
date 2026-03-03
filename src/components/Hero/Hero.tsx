@@ -52,7 +52,7 @@ export default function Hero() {
         />
 
         <Image
-          src="/image_hero.png"
+          src="/image_hero.webp"
           alt="Hero illustration"
           fill
           priority
